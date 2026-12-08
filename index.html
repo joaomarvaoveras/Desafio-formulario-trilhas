@@ -13,65 +13,77 @@
     
         <div id="form_header">
             <h1 id="form_title"> Formulário de inscrição </h1>
-            <h2 id="form-subtitle"> Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</h2>
-                
-                
+            <p id="form-subtitle"> Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+
+        <form id="form-inscricao" novalidate>
             <div id="input-group">
             <h2 id="titulo-participante"> Informações do participante</h2>
 
             <div class="input-box">
             <label for="nome-completo"> Nome completo</label>
             <input id="nome-completo" type="text" name="nome-completo" placeholder="Digite seu nome completo" required>  
+            <span class="erro-msg"></span>
         
         </div>
-
-        
-    </div>
 
       <div class="input-box">
             <label for="data-nascimento"> Data de nascimento </label>
             <input id="data-nascimento" type="date" name="data-nascimento" placeholder="Digite sua data de nascimento"  required>  
+            <span class="erro-msg"></span>
     </div>
     
     <div class="input-box">
             <label for="cpf"> CPF</label>
-            <input id="cpf" type="text" name="cpf" inputmode="numeric" maxlength="14" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}"placeholder="000.000.000-00" required>  
+            <input id="cpf" type="text" name="cpf" inputmode="numeric" maxlength="14" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" placeholder="000.000.000-00" required>  
+            <span class="erro-msg"></span>
     </div>
     
     <div class="input-box">
             <label for="sexo"> Sexo </label>
-            <select id="sexo" type="option" name="sexo"   required>
+            <select id="sexo" name="sexo" required>
                 <option value="" disabled selected>Selecione uma opção</option>
   <option value="feminino">Feminino</option>
   <option value="masculino">Masculino</option>
   <option value="outro">Outro</option>
   <option value="nao-informar">Prefiro não informar</option>
 </select> 
+            <span class="erro-msg"></span>
     </div>
-<form id="form-inscricao" novalidate>
             <div class="input-box">
             <label for="title-email"> E-mail </label>
             <input id="title-email" type="email" name="title-email" placeholder="email" required>  
+            <span class="erro-msg"></span>
     </div>
 
                 <div class="input-box">
             <label for="telefone"> Telefone </label>
             <input id="telefone" type="tel" name="telefone" placeholder=" (00) 00000-0000 " required>  
+            <span class="erro-msg"></span>
     </div>
-    
-    <div id="botoes">
-    <button id="cancelar"> 
-        <a href="#"> cancelar </a></button>
+            </div>
 
-                <button id="login"> <a href="#"> Fazer inscrição </a></button>
+    <div class="input-box" id="termos-box">
+            <label class="termos">
+                <input id="termos" type="checkbox" name="termos">
+                <span>Declaro que li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="#">Política de Privacidade</a>.</span>
+            </label>
+            <span class="erro-msg"></span>
+    </div>
+
+    <div id="botoes">
+    <button id="cancelar" type="reset">Cancelar</button>
+
+                <button id="login" type="submit">Fazer inscrição</button>
             
             </div>
+    <p id="sucesso">Inscrição feita com sucesso!</p>
 </form>
 
         </div>
 
      <div id="form_image">
             <img src="src/styles/img/ilustração.png" alt="ilustração">
+     </div>
 
     </main>
 
